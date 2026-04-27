@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Journal — Adaeze Couture | Fashion Tips & Nigerian Style</title>
+  <meta name="description" content="Fashion insights, style guides, and Nigerian trend reports from Adaeze Okoye — designer and founder of Adaeze Couture, Lagos." />
+  <link rel="canonical" href="https://adaezecouture.com/blog.html" />
+  <meta property="og:title"       content="The Journal — Adaeze Couture" />
+  <meta property="og:description" content="Fashion insights and Nigerian style guides from Adaeze Couture." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { theme: { extend: { colors: { gold:'#b8975a', cream:'#faf7f2', charcoal:'#1c1a18' }}}}</script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="cream-bg">
+
+  <!-- NAV -->
+  <nav id="navbar" class="scrolled py-4 px-6 md:px-10 lg:px-16" role="navigation" aria-label="Main navigation">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <a href="index.html" class="nav-logo" aria-label="Adaeze Couture home">Adaeze <em style="font-style:italic;font-weight:400;">Couture</em></a>
+      <div class="hidden md:flex items-center gap-8" role="menubar">
+        <a href="index.html"     class="nav-link" role="menuitem">Home</a>
+        <a href="portfolio.html" class="nav-link" role="menuitem">Portfolio</a>
+        <a href="about.html"     class="nav-link" role="menuitem">About</a>
+        <a href="services.html"  class="nav-link" role="menuitem">Services</a>
+        <a href="blog.html"      class="nav-link active" role="menuitem">Journal</a>
+        <a href="contact.html"   class="btn-primary" role="menuitem">Book Consultation</a>
+      </div>
+      <button id="menu-btn" class="md:hidden p-2" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4" role="menu">
+      <div class="flex flex-col gap-1 px-2">
+        <a href="index.html"     class="nav-link block py-3 px-3 text-sm rounded" role="menuitem">Home</a>
+        <a href="portfolio.html" class="nav-link block py-3 px-3 text-sm rounded" role="menuitem">Portfolio</a>
+        <a href="about.html"     class="nav-link block py-3 px-3 text-sm rounded" role="menuitem">About</a>
+        <a href="services.html"  class="nav-link block py-3 px-3 text-sm rounded" role="menuitem">Services</a>
+        <a href="blog.html"      class="nav-link block py-3 px-3 text-sm rounded" role="menuitem">Journal</a>
+        <a href="contact.html"   class="btn-primary mt-3 justify-center" role="menuitem">Book Consultation</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero" role="banner">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 lg:px-16 relative z-10">
+      <nav class="breadcrumb mb-6" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        <span>Journal</span>
+      </nav>
+      <p class="section-label mb-4" style="color:var(--gold);">The Journal</p>
+      <h1 class="page-hero-title">Style notes from<br><em>the atelier</em></h1>
+      <p class="mt-4 max-w-xl" style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-style:italic;color:rgba(255,255,255,.65);">
+        Thoughts on Nigerian fashion, dressing with intention, and the stories clothes tell.
+      </p>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- FEATURED POST -->
+    <section class="py-16 px-6 md:px-10 lg:px-16" style="background:#fff;" aria-labelledby="featured-post-heading">
+      <div class="max-w-7xl mx-auto">
+        <p class="section-label mb-8">Featured Story</p>
+
+        <article class="grid lg:grid-cols-2 gap-12 items-center" aria-labelledby="featured-post-title">
+          <div class="blog-card-img-wrap rounded-sm overflow-hidden">
+            <img
+              src="assets/images/blog/blog1.jpg"
+              alt="Nigerian fashion trends defining 2024 — editorial spread"
+              loading="eager"
+              width="700" height="438"
+              class="w-full"
+              style="aspect-ratio:16/10;object-fit:cover;"
+              onerror="this.src='';this.style.background='linear-gradient(135deg,#2e1f0f,#4a3020)';this.style.display='block';this.style.minHeight='300px';"
+            />
+          </div>
+          <div>
+            <span class="blog-category">Trends</span>
+            <h2 id="featured-post-title" class="section-title mt-3 mb-4" style="font-size:clamp(1.6rem,3vw,2.2rem);">
+              Nigerian Fashion Trends Defining 2024
+            </h2>
+            <p class="text-sm leading-relaxed mb-3" style="color:var(--warm-gray);">November 12, 2024 &nbsp;·&nbsp; 5 min read</p>
+            <p class="leading-relaxed mb-6" style="color:var(--warm-gray);font-size:.92rem;">
+              From Afro-fusion silhouettes to bold Adire prints, here are the trends reshaping Nigerian fashion — and how to wear them with intention rather than impulse.
+            </p>
+            <button class="btn-outline-dark read-post-btn" data-id="1" aria-label="Read Nigerian Fashion Trends Defining 2024">
+              Read Article
+              <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ALL POSTS -->
+    <section class="py-20 px-6 md:px-10 lg:px-16 cream-bg" aria-labelledby="all-posts-heading">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+          <div>
+            <p class="section-label mb-3">All Articles</p>
+            <h2 id="all-posts-heading" class="section-title">More from the <em>journal</em></h2>
+          </div>
+        </div>
+
+        <div id="blog-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" role="list" aria-label="Blog post listing"></div>
+
+      </div>
+    </section>
+
+    <!-- NEWSLETTER STRIP -->
+    <section class="py-20 px-6 md:px-10 lg:px-16" style="background:var(--charcoal);" aria-labelledby="newsletter-heading">
+      <div class="max-w-2xl mx-auto text-center">
+        <p class="section-label justify-center mb-4" style="color:var(--gold);">Stay in the Loop</p>
+        <h2 id="newsletter-heading" class="section-title mb-4" style="color:#fff;">
+          Style notes, straight<br>to your <em style="color:var(--gold-light);">inbox</em>
+        </h2>
+        <p class="mb-8 text-sm" style="color:rgba(255,255,255,.5);">
+          New articles, collection previews, and occasional behind-the-scenes moments — no spam, ever.
+        </p>
+        <form id="newsletter-form" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" aria-label="Newsletter signup">
+          <input
+            type="email"
+            name="email"
+            placeholder="Your email address"
+            required
+            style="flex:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:1px;padding:.9rem 1.1rem;color:#fff;font-size:.9rem;outline:none;font-family:'Inter',sans-serif;"
+            aria-label="Email address for newsletter"
+          />
+          <button type="submit" class="btn-primary" style="white-space:nowrap;" aria-label="Subscribe to newsletter">Subscribe</button>
+        </form>
+        <p class="mt-4 text-xs" style="color:rgba(255,255,255,.3);">By subscribing you agree to receive occasional emails from Adaeze Couture. Unsubscribe anytime.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BLOG MODAL -->
+  <div id="blog-modal"
+       class="hidden fixed inset-0 z-50 items-start justify-center overflow-y-auto"
+       style="background:rgba(10,8,5,.92);padding:2rem 1rem;"
+       role="dialog"
+       aria-modal="true"
+       aria-label="Blog post reader"
+       tabindex="-1">
+    <div id="blog-modal-inner"
+         style="background:var(--cream);border-radius:2px;width:100%;max-width:760px;margin:auto;position:relative;">
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="py-10 px-6 md:px-10 lg:px-16 border-t border-white/10" style="background:var(--charcoal);" role="contentinfo">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <a href="index.html" class="footer-logo">Adaeze <em style="font-style:italic;font-weight:400;">Couture</em></a>
+      <nav class="flex gap-6" aria-label="Footer navigation">
+        <a href="portfolio.html" class="footer-link text-xs">Portfolio</a>
+        <a href="about.html"     class="footer-link text-xs">About</a>
+        <a href="services.html"  class="footer-link text-xs">Services</a>
+        <a href="contact.html"   class="footer-link text-xs">Contact</a>
+      </nav>
+      <p style="font-size:.72rem;color:rgba(255,255,255,.35);">&copy; <span id="year"></span> Adaeze Couture</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top">
+    <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+  </button>
+  <div id="toast" role="alert" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/blog.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    /* Featured post button */
+    document.querySelectorAll('.read-post-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = parseInt(btn.dataset.id);
+        if (typeof openBlogModal === 'function') openBlogModal(id);
+      });
+    });
+
+    /* Newsletter form */
+    document.getElementById('newsletter-form')?.addEventListener('submit', e => {
+      e.preventDefault();
+      const btn = e.target.querySelector('button');
+      btn.textContent = 'Subscribed!';
+      btn.disabled = true;
+      window.showToast?.('You\'re on the list — welcome!', 'success');
+      setTimeout(() => { btn.textContent = 'Subscribe'; btn.disabled = false; e.target.reset(); }, 3000);
+    });
+  </script>
+</body>
+</html>
