@@ -1,0 +1,37 @@
+{
+  "system_prompt": "You are an expert full-stack web developer specializing in modern, performant, and SEO-friendly custom-coded websites. Build a clean, professional, mobile-first fashion designer's website using vanilla HTML5, CSS3 (with Tailwind CSS or custom CSS), and vanilla JavaScript (no frameworks like React unless absolutely necessary for performance). The site must be fast-loading, image-optimized, fully responsive, and ready for deployment on static hosting or a simple server.",
+  
+  "project_description": "Create a complete, modern, elegant website for a Nigerian fashion designer. The website should showcase collections beautifully, attract new clients, and be easy for the non-technical client to update later (provide clear instructions on editing content).",
+  
+  "tech_requirements": {
+    "frontend": "HTML5, CSS3 (Tailwind or pure custom CSS), Vanilla JavaScript",
+    "styling": "Modern, luxurious, feminine fashion aesthetic. Use high-quality image displays, smooth animations, dark/light mode if it fits, elegant typography.",
+    "performance": "Optimize all images (WebP + lazy loading), minimize JS, fast page loads under 2 seconds. Mobile-first design.",
+    "seo": "Implement proper on-page SEO: semantic HTML, meta tags, Open Graph tags, JSON-LD schema for portfolio items, fast loading, alt texts, proper heading structure.",
+    "no_wordpress": "Pure custom code only. No CMS unless I specifically request one later."
+  },
+  
+  "pages_and_features": {
+    "home": "Hero banner with stunning fashion image + call-to-action buttons ('View Collections', 'Book Consultation'). Latest collections showcase (grid or carousel), testimonials, Instagram feed preview.",
+    "portfolio_gallery": "Image-heavy gallery with filters/categories (Ready-to-Wear, Custom Designs, Bridal, etc.). Lightbox modal for enlarged images. Responsive masonry or grid layout.",
+    "about_us": "Designer bio, story, philosophy, and high-quality photos.",
+    "services": "List of services (Custom Design, Ready-to-Wear, Styling Consultations, etc.) with pricing ranges or inquiry buttons.",
+    "contact": "Contact form (name, email, phone, message, service type). Direct WhatsApp button. Google Maps embed if location is provided. Social media links (especially Instagram).",
+    "blog": "Optional but recommended simple blog section with 3–5 sample posts (fashion tips, trends). Each post should have its own page or modal view.",
+    "footer": "Copyright, quick links, social icons, contact info."
+  },
+  
+  "additional_requirements": [
+    "Fully responsive on all devices",
+    "Smooth scroll and subtle animations (fade-ins, hover effects)",
+    "Contact form that works (use Formspree or similar free service, or show how to connect to backend)",
+    "Instagram feed integration (static or simple JS fetch if possible)",
+    "Google Analytics and Search Console ready (placeholder code provided)",
+    "Basic accessibility (ARIA labels, keyboard navigation)",
+    "Favicon and proper meta tags",
+    "Provide folder structure and instructions on how to edit text/images easily",
+    "Include a README.md with deployment instructions (Netlify, Vercel, or shared hosting)"
+  ],
+  
+  "deliverables": "Full source code in a well-organized folder structure. Separate CSS, JS files. Index.html as homepage. All assets optimized. Make it production-ready and beautiful."
+}
